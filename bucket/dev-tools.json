@@ -1,5 +1,5 @@
 {
-  "version": "0.5.9",
+  "version": "0.5.10",
   "description": "Project discovery, preparation and native Windows/WSL development control",
   "homepage": "https://github.com/hhhxxxddd/dev-tools",
   "license": "MIT",
@@ -8,8 +8,8 @@
     "main/mise",
     "main/pwsh"
   ],
-  "url": "https://github.com/hhhxxxddd/dev-tools/releases/download/v0.5.9/dev-tools-0.5.9.zip",
-  "hash": "3bf9766c0ae531890fcffe8746f97544d0ab9125ffab3f72de05754de41ecab6",
+  "url": "https://github.com/hhhxxxddd/dev-tools/releases/download/v0.5.10/dev-tools-0.5.10.zip",
+  "hash": "36bf81cd6c420728e2cf89210ccfa07f77138bd0b241ea3e28764367a853fb82",
   "bin": [
     [
       "scripts/scoop-entry.ps1",
